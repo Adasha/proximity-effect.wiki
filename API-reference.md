@@ -1,4 +1,4 @@
-# Params object
+## Params object
 ```javascript
 ParamsObject = {
     attack: [0>1],
@@ -22,3 +22,7 @@ ParamsObject = {
 
 ### `direction`
 [String] If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
+
+
+## Adding effects
+The following CSS rules are currently supported: `opacity`, `transform` (most functions), `filter` (most functions). 
