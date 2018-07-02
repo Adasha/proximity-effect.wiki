@@ -8,9 +8,17 @@ ParamsObject = {
     direction: "horizontal | vertical | both"
 }
 ```
-## `attack`
+### `attack`
 The attack parameter sets the rate of transition change when the distance value is decreasing (mouse is moving closer). It is a number from zero to one, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
-## `decay`
-The decay parameter sets the rate of transition change when the distance value is increasing (mouse is moving away). It is a number from zero to one, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
+### `decay`
+The decay parameter sets the rate of transition change when the distance value is increasing (mouse is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
+### `threshold`
+Threshold is the radius from the centrepoint where the distance is treated as zero, like a dead zone.
+
+### `runoff`
+Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to a `mouseover` event.
+
+### `direction`
+If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
