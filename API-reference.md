@@ -18,11 +18,20 @@ ParamsObject = {
 [Number] Threshold is the radius from the centrepoint where the distance is treated as zero, like a dead zone.
 
 ### `runoff`
-[Number] Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to a `mouseover` event.
+[Number] Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to the `:hover` pseudo-class.
+
+### `boundary`
+
+### `invert`
 
 ### `direction`
 [String] If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
 
+### `offsetX`
+
+### `offsetY`
+
+### `jitter`
 
 ## Adding effects
 The following CSS rules are currently supported: `opacity`, `transform` (most functions), `filter` (most functions). 
