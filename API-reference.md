@@ -20,7 +20,7 @@ ParamsObject = {
 ### `runoff`
 [Number] Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to the `:hover` pseudo-class.
 
-### `boundary`
+### `boundary` (read-only)
 
 ### `invert`
 
