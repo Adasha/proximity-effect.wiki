@@ -1,3 +1,5 @@
+# Configuring the effect
+
 ## Params object
 ```javascript
 ParamsObject = {
@@ -5,11 +7,15 @@ ParamsObject = {
     decay: [0>1],
     threshold: [>=0],
     runoff: [>=0],
+    invert: true | false,
+    offsetX: [<>0],
+    offsetY: [<>0],
+    jitter: [>=0],
     direction: "horizontal | vertical | both"
 }
 ```
 ### `attack`
-[Number] The attack parameter sets the rate of transition change when the distance value is decreasing (mouse is moving closer). It is a number from zero to one, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
+[Number] The attack parameter sets the rate of transition change when the distance value is decreasing (mouse is moving closer). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
 ### `decay`
 [Number] The decay parameter sets the rate of transition change when the distance value is increasing (mouse is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
@@ -21,17 +27,19 @@ ParamsObject = {
 [Number] Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to the `:hover` pseudo-class.
 
 ### `boundary` (read-only)
+[Number] The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
 
 ### `invert`
+[Boolean] `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
 
 ### `direction`
 [String] If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
 
-### `offsetX`
-
-### `offsetY`
+### `offsetX` and `offsetY`
+[Number] The two offset properties shift the centre points of all affected elements from the default calculated point.
 
 ### `jitter`
+[Number] `jitter` randomises the centre point of each element by the value specified, creating a 'dithered' effect.
 
 ## Adding effects
 The following CSS rules are currently supported: `opacity`, `transform` (most functions), `filter` (most functions). 
