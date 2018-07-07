@@ -7,6 +7,7 @@ ParamsObject = {
     decay: [0>1],
     threshold: [>=0],
     runoff: [>=0],
+    accuracy : [>=0],
     invert: true | false,
     offsetX: [<>0],
     offsetY: [<>0],
@@ -28,6 +29,9 @@ ParamsObject = {
 
 ### `boundary` (read-only)
 [Number] The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
+
+### 'accuracy'
+[Number] A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. 
 
 ### `invert`
 [Boolean] `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
