@@ -30,7 +30,7 @@ ParamsObject = {
 ### `boundary` (read-only)
 [Number] The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
 
-### 'accuracy'
+### `accuracy`
 [Number] A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. 
 
 ### `invert`
