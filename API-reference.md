@@ -1,5 +1,18 @@
 # Configuring the effect
 
+## MouseFader properties
+
+### `MouseFader.target`
+
+
+### `MouseFader.preventCenterCalculations`
+
+## MouseFader methods
+
+### `MouseFader.addEffect()`
+
+### `MouseFader.setCenters()`
+
 ## Params object
 ```javascript
 ParamsObject = {
