@@ -11,7 +11,7 @@
 
 ### `MouseFader.addEffect()`
 
-### `MouseFader.setCenters()`
+### `MouseFader.setCenterPoints()`
 
 ## Params object
 ```javascript
