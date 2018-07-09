@@ -3,9 +3,10 @@
 ## MouseFader properties
 
 ### `MouseFader.target`
-
+[CURRENTLY CHANGING]
 
 ### `MouseFader.preventCenterCalculations`
+[Boolean] A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is changed, whenever a new `target` is named or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
 
 ## MouseFader methods
 
