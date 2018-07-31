@@ -2,17 +2,28 @@
 
 ## ProximityEffect properties
 
-### `ProximityEffect .target`
-[CURRENTLY CHANGING]
+### `ProximityEffect.target`
+[Element] A reference to an existing element within the same document scope to read the location of. A value of `null` or `undefined` causes the ProximityEffect instance to track the mouse pointer when calculating distances. If set to any other value the it uses the referenced element's coordinates for its calculations. 
 
 ### `ProximityEffect .preventCenterCalculations`
-[Boolean] A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is changed, whenever a new `target` is named or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
+[Boolean] A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is modified, whenever the affected elements are changed or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
 
 ## ProximityEffect methods
 
-### `ProximityEffect .addEffect()`
+### `ProximityEffect.addEffect()`
+Adds a new effect to the effect stack.
 
-### `ProximityEffect .setCenterPoints()`
+```javascript
+myEffect.addEffect(effectName, nearVal, farVal[, function, rule, unit]);
+```
+#### Arguments
+`addEffect()` takes 3 or 6 arguments. When using the extended syntax `effectName` can be null or empty but the additional 3 arguments are all required.
+
+#### Returns
+Nothing.
+
+
+### `ProximityEffect.setCenterPoints()`
 
 ## Params object
 ```javascript
@@ -30,10 +41,10 @@ ParamsObject = {
 }
 ```
 ### `attack`
-[Number] The attack parameter sets the rate of transition change when the distance value is decreasing (mouse is moving closer). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
+[Number] The attack parameter sets the rate of transition change when the distance value is decreasing (target is moving closer). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
 ### `decay`
-[Number] The decay parameter sets the rate of transition change when the distance value is increasing (mouse is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
+[Number] The decay parameter sets the rate of transition change when the distance value is increasing (target is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
 ### `threshold`
 [Number] Threshold is the radius from the centrepoint where the distance is treated as zero, like a dead zone.
