@@ -14,7 +14,7 @@
 Adds a new effect to the effect stack.
 
 ```javascript
-myEffect.addEffect(effectName, nearVal, farVal[, function, rule, unit]);
+myEffect.addEffect(effectName, nearVal, farVal[, rule, func, unit]);
 ```
 #### Arguments
 `addEffect()` takes 3 or 6 arguments. When using the extended syntax `effectName` can be null or empty but the additional 3 arguments are all required.
