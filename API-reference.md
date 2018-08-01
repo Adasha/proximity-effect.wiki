@@ -47,7 +47,7 @@ ParamsObject = {
     direction: "horizontal | vertical | both"
 }
 ```
-### `attack`
+### `attack` & `decay`
 __[Number]__ The attack and decay parameters set the rate of transition change when the distance value is decreasing (attack - target is moving closer) or increasing (decay - target is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack/decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
 ### `threshold`
