@@ -6,7 +6,7 @@
 __[Element]__ A reference to an existing element within the same document scope to read the location of. A value of `null` or `undefined` causes the ProximityEffect instance to track the mouse pointer when calculating distances. If set to any other value the it uses the referenced element's coordinates for its calculations. 
 
 ### `ProximityEffect.preventCenterCalculations`
-__[Boolean]_ A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is modified, whenever the affected elements are changed or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
+__[Boolean]__ A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is modified, whenever the affected elements are changed or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
 
 ## ProximityEffect methods
 
