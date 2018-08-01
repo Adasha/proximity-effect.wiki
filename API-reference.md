@@ -19,7 +19,7 @@ myEffect.addEffect(effectName, nearVal, farVal[, rule, func, unit]);
 #### Arguments
 `addEffect()` takes 3 or 6 arguments. When using the extended syntax `effectName` can be null or empty but the additional 3 arguments are all required.
 
-* `effectName` __[String]__ The name of a valid, natively supported effect. If using extended syntax this argument is ignored.
+* `effectName` __[String]__ The name of a valid, [natively supported effect](#supported-effects). If using extended syntax this argument is ignored.
 * `nearVal` __[Number]__ The effect's value when the target is closest to an element.
 * `farVal` __[Number]__ The effect's value when the target is furthest from an element.
 * `rule` __[String]__ The name of a custom CSS rule.
@@ -105,3 +105,5 @@ The following CSS rules are directly supported:
 
 ### other
 `opacity`
+
+Any other single, numeric CSS value can be added using the extended syntax.
