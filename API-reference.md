@@ -74,5 +74,34 @@ __[Number]__ The two offset properties shift the centre points of all affected e
 ### `jitter`
 __[Number]__ `jitter` randomises the centre point of each element by the value specified, creating a 'dithered' effect.
 
-## Adding effects
-The following CSS rules are currently supported: `opacity`, `transform` (most functions), `filter` (most functions). 
+## Supported effects
+The following CSS rules are directly supported:
+
+### `transform`
+`translateX` [unit: `px`]
+`translateY` [unit: `px`]
+`translateZ` [unit: `px`]
+`rotate`     [unit: `deg`]
+`rotateX`    [unit: `deg`]
+`rotateY`    [unit: `deg`]
+`rotateZ`    [unit: `deg`]
+`scale`
+`scaleX`
+`scaleY`
+`scaleZ`
+`skewX`      [unit: `deg`]
+`skewY`      [unit: `deg`]
+
+### `filter`
+`blur`       [unit: `px`]
+`brightness` [unit: `%`]
+`contrast`   [unit: `%`]
+`grayscale`  [unit: `%`]
+`hueRotate`  [unit: `deg`]
+`invert`     [unit: `%`]
+<del>`opacity`</del> _disabled in favour of simple `opacity` for now_
+`saturate`   [unit: `%`]
+`sepia`      [unit: `%`]
+
+### other
+`opacity`
