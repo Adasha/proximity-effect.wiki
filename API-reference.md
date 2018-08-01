@@ -78,30 +78,30 @@ __[Number]__ `jitter` randomises the centre point of each element by the value s
 The following CSS rules are directly supported:
 
 ### `transform`
-`translateX` [unit: `px`]
-`translateY` [unit: `px`]
-`translateZ` [unit: `px`]
-`rotate`     [unit: `deg`]
-`rotateX`    [unit: `deg`]
-`rotateY`    [unit: `deg`]
-`rotateZ`    [unit: `deg`]
-`scale`
-`scaleX`
-`scaleY`
-`scaleZ`
-`skewX`      [unit: `deg`]
+`translateX` [unit: `px`],  
+`translateY` [unit: `px`],  
+`translateZ` [unit: `px`],  
+`rotate`     [unit: `deg`],  
+`rotateX`    [unit: `deg`],  
+`rotateY`    [unit: `deg`],  
+`rotateZ`    [unit: `deg`],  
+`scale`,  
+`scaleX`,  
+`scaleY`,  
+`scaleZ`,  
+`skewX`      [unit: `deg`],  
 `skewY`      [unit: `deg`]
 
 ### `filter`
-`blur`       [unit: `px`]
-`brightness` [unit: `%`]
-`contrast`   [unit: `%`]
-`grayscale`  [unit: `%`]
-`hueRotate`  [unit: `deg`]
-`invert`     [unit: `%`]
-<del>`opacity`</del> _disabled in favour of simple `opacity` for now_
-`saturate`   [unit: `%`]
-`sepia`      [unit: `%`]
+`blur`       [unit: `px`],  
+`brightness` [unit: `%`],  
+`contrast`   [unit: `%`],  
+`grayscale`  [unit: `%`],  
+`hueRotate`  [unit: `deg`],  
+`invert`     [unit: `%`],  
+<del>`opacity`</del> _disabled in favour of simple `opacity` for now_,  
+`saturate`   [unit: `%`],  
+`sepia`      [unit: `%`],  
 
 ### other
 `opacity`
