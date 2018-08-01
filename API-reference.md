@@ -3,10 +3,10 @@
 ## ProximityEffect properties
 
 ### `ProximityEffect.target`
-[Element] A reference to an existing element within the same document scope to read the location of. A value of `null` or `undefined` causes the ProximityEffect instance to track the mouse pointer when calculating distances. If set to any other value the it uses the referenced element's coordinates for its calculations. 
+__[Element]__ A reference to an existing element within the same document scope to read the location of. A value of `null` or `undefined` causes the ProximityEffect instance to track the mouse pointer when calculating distances. If set to any other value the it uses the referenced element's coordinates for its calculations. 
 
-### `ProximityEffect .preventCenterCalculations`
-[Boolean] A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is modified, whenever the affected elements are changed or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
+### `ProximityEffect.preventCenterCalculations`
+__[Boolean]_ A value of `true` prevents the automatic recalculation of each element's centre point. These are calculated any time the value of `offsetX`, `offsetY` or `jitter` is modified, whenever the affected elements are changed or when the viewport is scrolled or resized. The calculations can be triggered manually by calling `setCenterPoints()`. The default is `false`.
 
 ## ProximityEffect methods
 
@@ -18,6 +18,13 @@ myEffect.addEffect(effectName, nearVal, farVal[, rule, func, unit]);
 ```
 #### Arguments
 `addEffect()` takes 3 or 6 arguments. When using the extended syntax `effectName` can be null or empty but the additional 3 arguments are all required.
+
+* `effectName` __[String]__ The name of a valid, natively supported effect. If using extended syntax this argument is ignored.
+* `nearVal` __[Number]__ The effect's value when the target is closest to an element.
+* `farVal` __[Number]__ The effect's value when the target is furthest from an element.
+* `rule` __[String]__ The name of a custom CSS rule.
+* `func` __[String]__ The name of a CSS function, used in cases where the CSS rule has multiple styles (e.g. transform, filter). Leave as undefined or null if the CSS rule is simple.
+* `unit` __[String]__ The CSS unit to apply to the calculated value.
 
 #### Returns
 Nothing.
@@ -41,34 +48,31 @@ ParamsObject = {
 }
 ```
 ### `attack`
-[Number] The attack parameter sets the rate of transition change when the distance value is decreasing (target is moving closer). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
-
-### `decay`
-[Number] The decay parameter sets the rate of transition change when the distance value is increasing (target is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
+__[Number]__ The attack and decay parameters set the rate of transition change when the distance value is decreasing (attack - target is moving closer) or increasing (decay - target is moving away). It is a number from `0` to `1`, where zero indicates no change (effect is frozen) and one indicates the transition is instant. Attack/decay rate is dependent on the refresh rate and is not recommended when using mode `mousemove`.
 
 ### `threshold`
-[Number] Threshold is the radius from the centrepoint where the distance is treated as zero, like a dead zone.
+__[Number]__ Threshold is the radius from the centrepoint where the distance is treated as zero, like a dead zone.
 
 ### `runoff`
-[Number] Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to the `:hover` pseudo-class.
+__[Number]__ Runoff is the distance over which the effect fades from fully near to fully far. Setting `runoff` to `0` behaves similarly to the `:hover` pseudo-class.
 
 ### `boundary` (read-only)
-[Number] The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
+__[Number]__ The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
 
 ### `accuracy`
-[Number] A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. The default is `5` - you are unlikely to see much improvement with anything higher.
+__[Number]__ A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. The default is `5` - you are unlikely to see much improvement with anything higher.
 
 ### `invert`
-[Boolean] `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
+__[Boolean]__ `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
 
 ### `direction`
-[String] If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
+__[String]__ If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
 
 ### `offsetX` and `offsetY`
-[Number] The two offset properties shift the centre points of all affected elements from the default calculated point.
+__[Number]__ The two offset properties shift the centre points of all affected elements from the default calculated point.
 
 ### `jitter`
-[Number] `jitter` randomises the centre point of each element by the value specified, creating a 'dithered' effect.
+__[Number]__ `jitter` randomises the centre point of each element by the value specified, creating a 'dithered' effect.
 
 ## Adding effects
 The following CSS rules are currently supported: `opacity`, `transform` (most functions), `filter` (most functions). 
