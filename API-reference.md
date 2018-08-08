@@ -62,8 +62,8 @@ __[Number]__ The `boundary` is the sum of `threshold` and `runoff`, i.e. the out
 ### `accuracy`
 __[Number]__ A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. The default is `5` - you are unlikely to see much improvement with anything higher.
 
-### `reverse`
-__[Boolean]__ `reverse` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
+### `invert`
+__[Boolean]__ `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
 
 ### `direction`
 __[String]__ If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
