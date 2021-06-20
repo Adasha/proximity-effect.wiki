@@ -14,15 +14,14 @@ __[Boolean]__ A value of `true` prevents the automatic recalculation of each ele
 Adds a new effect to the effect stack.
 
 ```javascript
-myEffect.addEffect(effectName, nearVal, farVal[, params]);
+myEffect.addEffect(property, values[, params]);
 ```
 #### Arguments
-`addEffect()` takes 3 or 4 arguments.
+`addEffect()` takes the following arguments:
 
 * `effectName` __[String]__ The name of a valid, [natively supported effect](#supported-effects). If using extended syntax this argument is ignored.
-* `nearVal` __[Number]__ The effect's value when the target is closest to an element.
-* `farVal` __[Number]__ The effect's value when the target is furthest from an element.
-* `params` An object containing additional effect parameters, allowing for any CSS rule to be added and for some other advanced options.
+* `values` __[Array]__ An array of objects mapping distances to effect values. If a number is given for any index, it is converted to an object and automatically distributed.
+* `params` __[Object]__ (Optional) An object containing additional effect parameters, several of which can override global settings for this effect.
 
 #### Returns
 Nothing.
