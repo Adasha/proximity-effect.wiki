@@ -57,10 +57,10 @@ __[Number]__ Runoff is the distance over which the effect fades from fully near 
 __[Number]__ The `boundary` is the sum of `threshold` and `runoff`, i.e. the outermost distance where any effect is active.
 
 ### `accuracy`
-__[Number]__ A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. The default is `5` - you are unlikely to see much improvement with anything higher.
+__[Number]__ A positive integer that affects the accuracy of distance calculations, either for performance or visual reasons. A value of `0` indicates calculations are rounded off, effectively eliminating the tweens entirely. Higher numbers will round the calculations progressively less, smoothing out transitions at the cost of performance. The default is `5` - you are unlikely to see much improvement with anything higher, and may even introduce wobble.
 
 ### `invert`
-__[Boolean]__ `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`.
+__[Boolean]__ `invert` swaps the near and far radii of effect as defined by `runoff` without changing other properties such as `attack` and `decay`, or the mapping of values to distances.
 
 ### `direction`
 __[String]__ If `direction` is `horizontal` only the x-axis is used to calculate distances. If `direction` is `vertical` only the y-axis is used. A value of `both` measures the distance in two dimensions.
@@ -100,7 +100,5 @@ The following CSS rules are directly supported:
 `saturate`   [unit: `%`],  
 `sepia`      [unit: `%`],  
 
-### other
-`opacity`
 
-Any other single, numeric CSS value can be added using the extended syntax.
+Any other single, numeric CSS value can be added using the extended syntax.......
