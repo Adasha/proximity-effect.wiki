@@ -96,7 +96,7 @@ The following CSS rules are directly supported:
 `grayscale`  [unit: `%`],  
 `hueRotate`  [unit: `deg`],  
 `invert`     [unit: `%`],  
-<del>`opacity`</del> _disabled in favour of simple `opacity` for now_,  
+`opacity`    [unit: `%`],  
 `saturate`   [unit: `%`],  
 `sepia`      [unit: `%`],  
 
