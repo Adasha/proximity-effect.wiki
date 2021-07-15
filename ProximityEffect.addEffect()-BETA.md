@@ -22,6 +22,34 @@ Defines a single CSS property to be animated. You may specify a string value rep
 
 The simplest way to add a property to the effect stack is to use one of the pre-defined CSS properties by specifying it's name. These presets are baked in to ProximityEffect, including units, minimum and maximum values and so on.
 
+The following properties come pre-defined with ProximityEffect:
+
+| Name | CSS property/function | Specified unit |
+| --- | --- | --- |
+| "translateX" | transform: translateX() | "px"   |
+| "translateY" | transform: translateY() | "px"   |
+| "translateZ" | transform: translateZ() | "px"   |
+| "rotate"     | transform: rotate()     | "deg"  |
+| "rotateX"    | transform: rotateX()    | "deg"  |
+| "rotateY"    | transform: rotateY()    | "deg"  |
+| "rotateZ"    | transform: rotateZ()    | "deg"  |
+| "scale"      | transform: scale()      | *none* |
+| "scaleX"     | transform: scaleX()     | *none* |
+| "scaleY"     | transform: scaleY()     | *none* |
+| "scaleZ"     | transform: scaleZ()     | *none* |
+| "skewX"      | transform: skewX()      | "deg"  |
+| "skewY"      | transform: skewY()      | "deg"  |
+| "blur"       | filter: blur()          | "px"   |
+| "brightness" | filter: brightness()    | "%"    |
+| "contrast"   | filter: contrast()      | "%"    |
+| "grayscale"  | filter: grayscale()     | "%"    |
+| "hueRotate"  | filter: hue-rotate()    | "deg"  |
+| "invert"     | filter: invert()        | "%"    |
+| "opacity"    | filter: opacity()       | "%"    |
+| "saturation" | filter: saturation()    | "%"    |
+| "sepia"      | filter: sepia()         | "%"    |
+
+
 #### Custom properties
 
 By providing an object as the argument you can define custom CSS rules for ProximityEffect to animate. This has several uses, such as if the property is not already defined as a preset. It is also useful if you need to use a preset property in a way that differs from it's definition, such as using a different unit, for example.
@@ -30,7 +58,13 @@ To specify a custom property, the object you provide must contain certain key/va
 
 | Key | Type | Description |
 | --- | --- | --- |
-| `rule` | | |
+| `rule`    | String | The CSS rule being defined. E.g. "transform". |
+| `func`    | String | The function of the CSS rule being defined, where applicable. For example "scaleX". |
+| `unit`    | String | The preferred unit to use, such as "%" or "px". |
+| `args`    | Number | The number of arguments contained within the value. Currently only supports '1', for single value transitions. Eventually this will allow for multi-part values, such as rgb(). |
+| `default` | Number | The default value of the CSS property when none is specified. |
+| `min`     | Number | The minimum value of the CSS property. |
+| `max`     | Number | The maximum value of the CSS property. |
 
 ### `keyframes`
 
