@@ -1,6 +1,6 @@
 # ProximityEffect.addEffect()
 
-The `addEffect()` method defines a CSS property to be animated, along with the values the property should be through its animation. 
+The `addEffect()` method defines a CSS property to be animated, along with the values the property should be through its animation. Properties added with `addEffect()` are added to the effect stack and processed in the order they were added.
 
 > A future update will re-introduce the `params` argument to `addEffect()`, allowing for finer grained, per-property values.
 
