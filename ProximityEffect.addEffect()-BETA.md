@@ -28,6 +28,10 @@ By providing an object as the argument you can define custom CSS rules for Proxi
 
 To specify a custom property, the object you provide must contain certain key/value pairs to define the property and how ProximityEffect should handle it. As a bare minimum, the name of the property must be specified, with additional values (such as a unit) being provided as needed.
 
+| Key | Type | Description |
+| --- | --- | --- |
+| `rule` | | |
+
 ### `keyframes`
 
 (Array containing numbers or objects)
