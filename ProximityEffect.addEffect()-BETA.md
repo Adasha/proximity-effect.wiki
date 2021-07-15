@@ -92,10 +92,11 @@ The objects within the keyframes array must specify the didtance proportionally,
 
 | Property | Type | Description |
 | --- | --- | --- |
-| value | Number | Required - the value of the property at this keyframe. |
-| position | Number | The position of the keyframe along the effect's runoff, normalised to a value between 0 and 1. |
-| scatter | Number | The amount to randomise values if specified. |
-| scatterMethod | String | The method to generate randomised values for scatter. |
+| `value` | Number | Required - the value of the property at this keyframe. |
+| `position` | Number | The position of the keyframe along the effect's runoff, normalised to a value between 0 and 1. |
+| `scatter` | Number | The amount to randomise values if specified. |
+| `scatterMethod` | String | The method to generate randomised values for scatter. |
+| `unit` | String | Not yet implemented. |
 
 ### `params` (optional)
 
