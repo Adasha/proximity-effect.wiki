@@ -20,7 +20,7 @@ Defines a single CSS property to be animated. You may specify a string value rep
 
 #### Pre-defined properties
 
-The simplest way to add a property to the effect stack is to use one of the pre-defined CSS properties by specifying it's name. These presets are baked in to ProximityEffect, including units, minimum and maximum values and so on.
+The simplest way to add a property to the effect stack is to use one of the pre-defined CSS properties by specifying its name. These presets are baked in to ProximityEffect, including units, minimum and maximum values and so on.
 
 The following properties come pre-defined with ProximityEffect:
 
