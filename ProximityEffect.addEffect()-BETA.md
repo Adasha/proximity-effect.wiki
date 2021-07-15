@@ -7,7 +7,7 @@ The `addEffect()` method defines a CSS property to be animated, along with the v
 ## Basic syntax
 
 ```javascript
-ProximityEffectInstance.addEffect(property, values[, params]);
+ProximityEffectInstance.addEffect(property, keyframes[, params]);
 ```
 
 ## Arguments
@@ -28,7 +28,29 @@ By providing an object as the argument you can define custom CSS rules for Proxi
 
 To specify a custom property, the object you provide must contain certain key/value pairs to define the property and how ProximityEffect should handle it. As a bare minimum, the name of the property must be specified, with additional values (such as a unit) being provided as needed.
 
-### `values`
+### `keyframes`
+
+(Array containing numbers or objects)
+
+The `keyframes` array specifies the values of the defined property at various points through the animation. At a minimum, it needs to contain two indices, representing the start and end values of the animation.
+
+Each keyframe is defined with an object containing key/value pairs specifying the value itself and its timing, as well as additional, optional parameters. The first and last indices may be given as simple numbers instead. These are converted to the full object-based syntax, allowing for simpler creation of linear animations.
+
+> Currently, you can only specify two values in the `keyframes` array - if you add more than two, only the first and last values will be read, representing the nearest and furthest distances respectively. In the future, additional keyframes can be specified to create more complex animations.
+
+> If updating from versions prior to v3.0, it is often enough just to wrap the `near` and `far` arguments in square brackets to make it work with v3, e.g.:
+>
+> Before:
+>
+> `myStack.addEffect('opacity', 10, 90);`
+>
+> After:
+>
+> `myStack.addEffect('opacity', [10, 90]);`
+
+#### Keyframe object
+
+
 
 ### `params` (optional)
 
